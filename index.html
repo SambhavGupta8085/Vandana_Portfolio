@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vandana Gupta — teacher and academic professional in Gwalior, Madhya Pradesh.">
+<title>Vandana Gupta | Teacher & Academic Professional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#6244c5;--primary-dark:#5035aa;--ink:#1c1c1c;--muted:#6c757d;--soft:#f6f4fc;--line:#e8e5f1;--white:#fff;--shadow:0 12px 35px rgba(31,20,75,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{font-family:"DM Sans",sans-serif;color:var(--muted);line-height:1.7;background:var(--white)}
+h1,h2,h3,h4,.brand{font-family:Heebo,sans-serif;color:var(--ink);line-height:1.2}
+h1{font-size:clamp(2.7rem,6vw,4.8rem);font-weight:800;letter-spacing:-2px}
+h2{font-size:clamp(2rem,4vw,2.8rem);font-weight:700;margin-bottom:18px}
+h3{font-size:1.12rem;font-weight:700}
+p{margin:0 0 14px}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,calc(100% - 42px));margin:auto}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);box-shadow:0 2px 18px rgba(0,0,0,.045)}
+.nav-inner{min-height:76px;display:flex;align-items:center;gap:25px}
+.brand{font-size:1.3rem;font-weight:800;color:var(--primary);margin-right:auto}
+.nav-links{display:flex;gap:25px;align-items:center}
+.nav-links a{font-size:.92rem;font-weight:600;color:var(--ink);transition:.2s}
+.nav-links a:hover,.nav-links a.active{color:var(--primary)}
+.menu-btn{display:none;border:0;background:var(--soft);color:var(--primary);font-size:1.4rem;padding:7px 12px;border-radius:8px}
+.hero{padding:66px 0 72px;background:linear-gradient(120deg,#f8f7fc 0%,#fff 68%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}
+.eyebrow{color:var(--primary);font-size:.82rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+.hero h1 span{color:var(--primary)}
+.hero .lead{font-size:1.18rem;max-width:650px;margin:20px 0;color:#626575}
+.hero-photo{position:relative;max-width:440px;margin-left:auto}
+.hero-photo:before{content:"";position:absolute;inset:22px -18px -18px 22px;background:var(--primary);border-radius:12px}
+.hero-photo img{position:relative;width:100%;height:500px;object-fit:cover;object-position:center 28%;border-radius:10px;box-shadow:var(--shadow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 23px;border-radius:6px;font-weight:700;border:2px solid var(--primary);background:var(--primary);color:#fff;transition:.2s;cursor:pointer}
+.btn:hover{background:var(--primary-dark);border-color:var(--primary-dark);transform:translateY(-2px)}
+.resume-link{margin:12px 0 0;font-size:.92rem}.resume-link a{color:var(--primary);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.btn-outline{background:transparent;color:var(--primary);margin-left:9px}
+.btn-outline:hover{color:#fff}
+section{padding:78px 0}
+.section-kicker{color:var(--primary);font-size:.78rem;letter-spacing:2px;text-transform:uppercase;font-weight:800;margin-bottom:8px}
+.section-head{max-width:700px;margin-bottom:34px}
+.section-head p{max-width:650px}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+.about-photo img{width:100%;height:420px;object-fit:cover;border-radius:10px;box-shadow:var(--shadow)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}
+.stat{background:var(--soft);border-radius:8px;padding:18px 14px;text-align:center}
+.stat strong{display:block;font:800 2rem Heebo;color:var(--primary);line-height:1.1}
+.stat span{font-size:.82rem;font-weight:600;color:#666}
+.soft{background:var(--soft)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:55px}
+.skill-list{display:grid;gap:18px}
+.skill-label{display:flex;justify-content:space-between;font-weight:700;color:var(--ink);font-size:.9rem;margin-bottom:7px}
+.bar{height:8px;background:#e6e1f5;border-radius:20px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--primary);border-radius:20px}
+.timeline{border-left:3px solid #dcd4f4;margin:8px 0 0 8px;padding-left:25px}
+.timeline-item{position:relative;padding:0 0 24px}
+.timeline-item:before{content:"";position:absolute;left:-34px;top:5px;width:14px;height:14px;border:3px solid var(--primary);background:#fff;border-radius:50%}
+.timeline-item .date{color:var(--primary);font-size:.8rem;font-weight:800;letter-spacing:.5px}
+.timeline-item h3{margin:3px 0}
+.timeline-item .place{font-size:.9rem;color:var(--muted);font-weight:600}
+.timeline-item p{font-size:.9rem;margin:6px 0 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:25px;box-shadow:0 5px 20px rgba(31,20,75,.035);transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d5cafa}
+.card-icon{width:48px;height:48px;border-radius:10px;background:#eee9fb;color:var(--primary);display:grid;place-items:center;font-size:1.35rem;margin-bottom:17px}
+.card p{font-size:.92rem;margin:8px 0 0}
+.award-list{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.award{display:flex;gap:14px;padding:19px;background:#fff;border:1px solid var(--line);border-radius:9px}
+.award-icon{flex:0 0 42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#eee9fb;color:var(--primary);font-size:1.2rem}
+.award h3{font-size:1rem;margin:1px 0 4px}
+.award p{font-size:.86rem;margin:0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.gallery img{width:100%;height:255px;object-fit:cover;border-radius:9px;transition:.25s;box-shadow:0 5px 20px rgba(0,0,0,.06)}
+.gallery img:hover{transform:translateY(-5px)}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}
+.contact-item{display:flex;gap:14px;align-items:flex-start;margin:20px 0}
+.contact-icon{width:43px;height:43px;flex:0 0 43px;border-radius:8px;background:#eee9fb;color:var(--primary);display:grid;place-items:center}
+.contact-item b{display:block;color:var(--ink)}
+form{display:grid;gap:13px}
+input,textarea{width:100%;padding:13px 15px;border:1px solid #dedbe8;border-radius:6px;font:inherit;color:var(--ink);background:#fff}
+input:focus,textarea:focus{outline:2px solid #d9cff8;border-color:var(--primary)}
+textarea{min-height:140px;resize:vertical}
+footer{background:#171326;color:#c8c4d5;padding:25px 0;text-align:center;font-size:.88rem}
+footer b{color:#fff}
+.to-top{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:8px;background:var(--primary);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.to-top.show{opacity:1;pointer-events:auto}
+.reveal{opacity:0;transform:translateY(18px);transition:.65s}
+.reveal.visible{opacity:1;transform:none}
+
+/* Enhanced motion — subtle, accessible, and consistent with the ProMan-inspired theme */
+:root{--ease-out:cubic-bezier(.22,1,.36,1)}
+body{overflow-x:hidden}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;z-index:-1;pointer-events:none;filter:blur(2px)}
+.hero:before{width:330px;height:330px;right:-115px;top:-125px;background:radial-gradient(circle,rgba(98,68,197,.13),rgba(98,68,197,0) 70%);animation:orbDrift 11s ease-in-out infinite alternate}
+.hero:after{width:260px;height:260px;left:-120px;bottom:-140px;background:radial-gradient(circle,rgba(98,68,197,.10),rgba(98,68,197,0) 70%);animation:orbDrift 14s ease-in-out infinite alternate-reverse}
+.hero .eyebrow{animation:riseIn .7s var(--ease-out) both}
+.hero h1{animation:riseIn .85s .08s var(--ease-out) both}
+.hero .lead{animation:riseIn .85s .18s var(--ease-out) both}
+.hero .btn{animation:riseIn .85s .28s var(--ease-out) both}
+.hero-photo{animation:photoEnter 1s .12s var(--ease-out) both}
+.hero-photo img{animation:photoFloat 6s ease-in-out 1.2s infinite}
+.hero-photo:before{transition:transform .5s var(--ease-out)}
+.hero-photo:hover:before{transform:translate(8px,8px)}
+.nav{transition:box-shadow .3s ease,background .3s ease}
+.nav.scrolled{box-shadow:0 7px 25px rgba(31,20,75,.10);background:rgba(255,255,255,.98)}
+.nav-links a{position:relative}
+.nav-links a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:2px;background:var(--primary);transition:right .25s ease}
+.nav-links a:hover:after,.nav-links a.active:after{right:0}
+section{position:relative}
+.section-kicker{display:inline-block}
+.section-kicker:after{content:"";display:block;width:34px;height:2px;margin-top:5px;background:var(--primary);transform-origin:left;animation:lineGrow .8s .2s both}
+.reveal{opacity:0;transform:translate3d(0,25px,0);transition:opacity .75s var(--ease-out),transform .75s var(--ease-out)}
+.reveal.visible{opacity:1;transform:translate3d(0,0,0)}
+.cards .card,.award,.gallery img{will-change:transform}
+.card{position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--primary);transform:scaleY(0);transform-origin:bottom;transition:transform .35s var(--ease-out)}
+.card:hover:before{transform:scaleY(1)}
+.card-icon{transition:transform .35s var(--ease-out),background .35s ease,color .35s ease}
+.card:hover .card-icon{transform:translateY(-4px) rotate(-5deg);background:var(--primary);color:white}
+.award{transition:transform .3s var(--ease-out),box-shadow .3s ease,border-color .3s ease}
+.award:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d5cafa}
+.award-icon{transition:transform .35s var(--ease-out)}
+.award:hover .award-icon{transform:rotate(10deg) scale(1.08)}
+.gallery{perspective:900px}
+.gallery img{transition:transform .45s var(--ease-out),box-shadow .45s ease;cursor:zoom-in}
+.gallery img:hover{transform:translateY(-7px) scale(1.025);box-shadow:0 16px 35px rgba(31,20,75,.16)}
+.bar span{width:0!important;transition:width 1.25s .25s var(--ease-out)}
+.skill-list.animated .bar span{width:var(--bar-width)!important}
+.stat{transition:transform .3s var(--ease-out),box-shadow .3s ease}
+.stat:hover{transform:translateY(-4px);box-shadow:0 9px 22px rgba(98,68,197,.10)}
+.stat strong{font-variant-numeric:tabular-nums}
+.timeline-item{transition:transform .3s var(--ease-out)}
+.timeline-item:hover{transform:translateX(5px)}
+.timeline-item:before{transition:background .25s ease,box-shadow .25s ease}
+.timeline-item:hover:before{background:var(--primary);box-shadow:0 0 0 5px rgba(98,68,197,.12)}
+.btn{position:relative;overflow:hidden}
+.btn:after{content:"";position:absolute;top:-70%;left:-45%;width:28%;height:240%;background:rgba(255,255,255,.2);transform:rotate(25deg) translateX(-180%);transition:transform .65s ease}
+.btn:hover:after{transform:rotate(25deg) translateX(600%)}
+.to-top{transition:opacity .25s ease,transform .25s ease,background .25s ease}
+.to-top:hover{transform:translateY(-4px);background:var(--primary-dark)}
+@keyframes riseIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes photoEnter{from{opacity:0;transform:translateX(30px) scale(.97)}to{opacity:1;transform:translateX(0) scale(1)}}
+@keyframes photoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes orbDrift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-22px,18px,0) scale(1.12)}}
+@keyframes lineGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ .reveal{opacity:1;transform:none}
+ .bar span{width:var(--bar-width)!important}
+}
+
+@media(max-width:850px){.hero-grid,.about-grid,.two-col,.contact-grid{grid-template-columns:1fr;gap:35px}.hero-photo{margin:10px auto 0;max-width:400px}.hero-photo img{height:430px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.nav-inner{min-height:66px;flex-wrap:wrap;padding:10px 0}.menu-btn{display:block}.nav-links{display:none;order:3;width:100%;padding:8px 0 12px;flex-direction:column;align-items:flex-start;gap:10px}.nav-links.open{display:flex}.hero{padding:48px 0}.hero-photo img{height:370px}.stats{grid-template-columns:1fr 1fr}.cards,.award-list,.gallery{grid-template-columns:1fr}.gallery img{height:260px}section{padding:58px 0}.btn-outline{margin:8px 0 0}.container{width:min(100% - 32px,1120px)}}
+</style>
+</head>
+<body>
+<nav class="nav">
+ <div class="container nav-inner">
+  <a class="brand" href="#home">Vandana Gupta</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <div class="nav-links" id="navLinks">
+   <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </div>
+ </div>
+</nav>
+
+<header class="hero" id="home">
+ <div class="container hero-grid">
+  <div class="reveal">
+   <div class="eyebrow">Teacher · Academic Professional · Gwalior</div>
+   <h1>I'm <span>Vandana<br>Gupta</span></h1>
+   <p class="lead">An experienced educator dedicated to helping children learn with confidence. Teaching Mathematics, Environmental Studies, Computer and Hindi, with a strong background in academic coordination and school leadership.</p>
+   <a class="btn" href="#experience">Explore my experience</a>
+   <a class="btn btn-outline" href="https://drive.google.com/uc?export=download&id=1IJTmwsWsiIbxDDKo-29t7vG-JbBdLcJe" target="_blank" rel="noopener">↓ Download Resume</a>
+   <p class="resume-link"><a href="https://drive.google.com/file/d/1IJTmwsWsiIbxDDKo-29t7vG-JbBdLcJe/view?usp=sharing" target="_blank" rel="noopener">View resume on Google Drive ↗</a></p>
+   <a class="btn btn-outline" href="#contact">Contact me</a>
+  </div>
+  <div class="hero-photo reveal"><img src="portrait.jpg" alt="Portrait of Vandana Gupta"></div>
+ </div>
+</header>
+
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-photo reveal"><img src="library1.jpg" alt="Vandana in a school library"></div>
+  <div class="reveal">
+   <div class="section-kicker">A little about me</div><h2>About Me</h2>
+   <p>I am an education professional with extensive experience in school teaching, academic coordination, student mentoring and educational leadership. Across my teaching career, I have worked as a Mother Teacher, subject teacher, academic coordinator and Principal.</p>
+   <p>I believe in making lessons clear, encouraging curiosity and giving students the guidance they need to progress at their own pace.</p>
+   <div class="stats">
+    <div class="stat"><strong>19+</strong><span>Years of cumulative experience</span></div>
+    <div class="stat"><strong>14</strong><span>Teaching staff supervised</span></div>
+    <div class="stat"><strong>4</strong><span>Subjects taught</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="skills">
+ <div class="container two-col">
+  <div class="reveal">
+   <div class="section-kicker">What I bring</div><h2>Skills & Expertise</h2>
+   <div class="skill-list">
+    <div><div class="skill-label"><span>Classroom Teaching</span><span>Core strength</span></div><div class="bar"><span style="width:95%"></span></div></div>
+    <div><div class="skill-label"><span>Academic Coordination</span><span>Core strength</span></div><div class="bar"><span style="width:90%"></span></div></div>
+    <div><div class="skill-label"><span>Student Mentoring</span><span>Core strength</span></div><div class="bar"><span style="width:90%"></span></div></div>
+    <div><div class="skill-label"><span>School Administration</span><span>Core strength</span></div><div class="bar"><span style="width:88%"></span></div></div>
+   </div>
+   <p style="font-size:.82rem;margin-top:12px">Visual indicators represent areas of professional focus, not formal test scores.</p>
+  </div>
+  <div class="reveal">
+   <div class="section-kicker">Subjects & capabilities</div><h2>Teaching Areas</h2>
+   <div class="cards" style="grid-template-columns:1fr 1fr">
+    <div class="card"><div class="card-icon">∑</div><h3>Mathematics</h3><p>Concept-based teaching and problem solving.</p></div>
+    <div class="card"><div class="card-icon">🌱</div><h3>EVS</h3><p>Environmental Studies and foundational learning.</p></div>
+    <div class="card"><div class="card-icon">▣</div><h3>Computer</h3><p>Computer education and practical concepts.</p></div>
+    <div class="card"><div class="card-icon">अ</div><h3>Hindi</h3><p>Language learning and classroom instruction.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="container">
+  <div class="section-head reveal"><div class="section-kicker">My career journey</div><h2>Teaching & Academic Experience</h2><p>School-based teaching and academic leadership experience, presented from most recent to earliest.</p></div>
+  <div class="two-col">
+   <div class="timeline reveal">
+    <div class="timeline-item"><div class="date">2022 – 2023</div><h3>Principal</h3><div class="place">Wisdom World School, Milawali, Gwalior</div><p>Managed class, examination and PTM schedules; guided and supervised 14 teaching staff; monitored teaching activities and supported students needing additional academic guidance.</p></div>
+    <div class="timeline-item"><div class="date">2019 – 2022</div><h3>Subject Teacher & Academic Coordinator</h3><div class="place">Siddh Vidhya Peeth, Gwalior</div><p>Taught Mathematics, EVS and Computer, alongside academic coordination responsibilities.</p></div>
+    <div class="timeline-item"><div class="date">2015 – 2018</div><h3>Teacher — Mathematics, EVS, Computer & Hindi</h3><div class="place">Model Kerala Higher Secondary School, Gwalior</div><p>Taught four subjects and supported students through classroom learning activities.</p></div>
+   </div>
+   <div class="timeline reveal">
+    <div class="timeline-item"><div class="date">2011 – 2014</div><h3>EVS & Computer Teacher</h3><div class="place">S. Kinder Garten, Gwalior</div><p>Delivered Environmental Studies and Computer lessons to school students.</p></div>
+    <div class="timeline-item"><div class="date">2009 – 2011</div><h3>Mother Teacher</h3><div class="place">S. Kinder Garten, Gwalior</div><p>Supported children's classroom learning and day-to-day educational activities.</p></div>
+    <div class="timeline-item"><div class="date">2004 – 2006</div><h3>Mother Teacher</h3><div class="place">First Step School, Gwalior</div><p>Worked in a school teaching role, supporting foundational learning.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="education">
+ <div class="container">
+  <div class="section-head reveal"><div class="section-kicker">Academic background</div><h2>Education & Qualifications</h2></div>
+  <div class="cards">
+   <div class="card reveal"><div class="card-icon">🎓</div><h3>B.Lib.</h3><p>MGCG Vishwavidyalaya, Chitrakoot · 2020</p><b>73.6%</b></div>
+   <div class="card reveal"><div class="card-icon">📘</div><h3>D.El.Ed.</h3><p>Madhya Pradesh Board · 2016</p><b>91.7%</b></div>
+   <div class="card reveal"><div class="card-icon">💻</div><h3>PGDCA</h3><p>MMYV Vishwavidyalaya · 2016</p><b>75.6%</b></div>
+   <div class="card reveal"><div class="card-icon">📚</div><h3>B.Com.</h3><p>Jiwaji University, Gwalior · 2003</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="awards">
+ <div class="container">
+  <div class="section-head reveal"><div class="section-kicker">Milestones</div><h2>Awards & Recognition</h2><p>Recognition for teaching, educational contribution and co-curricular involvement.</p></div>
+  <div class="award-list">
+   <div class="award reveal"><div class="award-icon">🏆</div><div><h3>Best Teacher Award</h3><p>Model Kerala Higher Secondary School, Gwalior.</p></div></div>
+   <div class="award reveal"><div class="award-icon">🏆</div><div><h3>Best Teacher Award</h3><p>Siddh Vidhya Peeth, Gwalior.</p></div></div>
+   <div class="award reveal"><div class="award-icon">✦</div><div><h3>Recognition</h3><p>Jan Utsav Nyay, Gwalior.</p></div></div>
+   <div class="award reveal"><div class="award-icon">🥈</div><div><h3>Second Position — Dance Teacher</h3><p>Model Kerala Higher Secondary School, 2017–2018.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="gallery">
+ <div class="container">
+  <div class="section-head reveal"><div class="section-kicker">In and around the classroom</div><h2>Gallery</h2><p>Snapshots from teaching and school activities.</p></div>
+  <div class="gallery">
+   <img class="reveal" src="classroom.jpg" alt="Vandana teaching in a classroom">
+   <img class="reveal" src="library2.jpg" alt="Vandana with a book in the library">
+   <img class="reveal" src="library1.jpg" alt="Vandana among library books">
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container contact-grid">
+  <div class="reveal">
+   <div class="section-kicker">Get in touch</div><h2>Let's Connect</h2>
+   <p>For teaching opportunities, academic collaboration or school-related enquiries, feel free to get in touch.</p>
+   <div class="contact-item"><div class="contact-icon">⌖</div><div><b>Location</b>Gwalior, Madhya Pradesh, India</div></div>
+   <div class="contact-item"><div class="contact-icon">✉</div><div><b>Email</b><a href="mailto:Vandanag0606@gmail.com">Vandanag0606@gmail.com</a></div></div>
+   <div class="contact-item"><div class="contact-icon">☎</div><div><b>Phone</b><a href="tel:+919039207151">+91 90392 07151</a></div></div>
+  </div>
+  <form id="contactForm" class="reveal">
+   <input id="senderName" placeholder="Your name" aria-label="Your name" required>
+   <input id="senderEmail" type="email" placeholder="Your email" aria-label="Your email" required>
+   <input id="subject" placeholder="Subject" aria-label="Subject" required>
+   <textarea id="message" placeholder="Write your message" aria-label="Write your message" required></textarea>
+   <button class="btn" type="submit">Send Message</button>
+  </form>
+ </div>
+</section>
+
+<footer><div class="container">© <span id="year"></span> <b>Vandana Gupta</b> · Teacher & Academic Professional · Gwalior</div></footer>
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top">↑</a>
+<script>
+const menuBtn=document.getElementById('menuBtn'), navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+
+document.getElementById('contactForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=document.getElementById('senderName').value;
+ const email=document.getElementById('senderEmail').value;
+ const subject=document.getElementById('subject').value;
+ const message=document.getElementById('message').value;
+ const body=encodeURIComponent(`From: ${name} (${email})
+
+${message}`);
+ window.location.href=`mailto:Vandanag0606@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+});
+
+const toTop=document.getElementById('toTop');
+const nav=document.querySelector('.nav');
+const navAnchors=[...document.querySelectorAll('.nav-links a')];
+const sections=navAnchors.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+function updateScrollUI(){
+ const y=window.scrollY;
+ toTop.classList.toggle('show',y>400);
+ nav.classList.toggle('scrolled',y>12);
+ let current='';
+ sections.forEach(s=>{if(y>=s.offsetTop-150) current=s.id});
+ navAnchors.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current));
+}
+window.addEventListener('scroll',updateScrollUI,{passive:true});
+updateScrollUI();
+
+const revealEls=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+ const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}
+ }),{threshold:.08,rootMargin:'0px 0px -35px 0px'});
+ revealEls.forEach(el=>revealObserver.observe(el));
+}else{revealEls.forEach(el=>el.classList.add('visible'))}
+
+const skillList=document.querySelector('.skill-list');
+if(skillList){
+ document.querySelectorAll('.skill-list .bar span').forEach((bar,i)=>{
+  const widths=['95%','90%','90%','88%'];
+  bar.style.setProperty('--bar-width',widths[i]||'85%');
+ });
+ if('IntersectionObserver' in window){
+  const skillObserver=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{if(entry.isIntersecting){skillList.classList.add('animated');skillObserver.disconnect()}});
+  },{threshold:.25});
+  skillObserver.observe(skillList);
+ }else skillList.classList.add('animated');
+}
+
+// Count-up figures when the About section enters the viewport.
+const counters=[...document.querySelectorAll('.stat strong')];
+function countUp(el){
+ if(el.dataset.counted)return;
+ el.dataset.counted='true';
+ const target=parseInt(el.textContent,10);
+ const suffix=el.textContent.includes('+')?'+':'';
+ const start=performance.now(),duration=1100;
+ function tick(now){
+  const p=Math.min((now-start)/duration,1), eased=1-Math.pow(1-p,3);
+  el.textContent=Math.round(target*eased)+suffix;
+  if(p<1)requestAnimationFrame(tick);
+ }
+ requestAnimationFrame(tick);
+}
+if('IntersectionObserver' in window){
+ const countObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){countUp(entry.target);countObserver.unobserve(entry.target)}
+ }),{threshold:.7});
+ counters.forEach(c=>countObserver.observe(c));
+}else counters.forEach(countUp);
+
+// Respect reduced-motion preferences and add a gentle stagger to card reveals.
+document.querySelectorAll('.cards .reveal,.award-list .reveal,.gallery .reveal').forEach((el,i)=>{
+ el.style.transitionDelay=(Math.min(i%4,3)*80)+'ms';
+});
+</script>
+</body></html>
